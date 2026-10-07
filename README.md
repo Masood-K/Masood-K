@@ -1,50 +1,35 @@
-<h1 align="center">Hi, I'm Masood 👋</h1>
+# Masood Khan Patan
 
-<p align="center">
-  MSc student @ RWTH Aachen · Deep Learning, Computer Vision & Scientific ML researcher — building simulation engine solvers, exploring LLMs, VLMs and Reinforcement learning<br/>
-  Building physics-informed neural networks and language models from scratch
-</p>
+**Robotics & AI | M.Sc. Robotic Systems Engineering, RWTH Aachen University**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
-</p>
+[Portfolio](https://masood-patan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/peerulla-masood-khan-patan)
 
----
+I am an M.Sc. Robotic Systems Engineering student at RWTH Aachen University, building my direction in intelligent robotics through perception, motion and control, physics-based simulation, and machine learning. Before my master's studies, I worked for about seven years at Tata Consultancy Services.
 
-## About me
+## Selected work
 
-- 🎓 MSc **Robotics Systems Engineering** @ **RWTH Aachen University**
-- 🔬 Research focus: **Deep Learning**, **Computer Vision**, **Robotics**- spanning **Simulation Engine Solvers**, **Reinforcement Learning**, **LLMs**, **VLMs**, **VLAs** and **Physics-Informed Neural Networks**
-- 🧠 Currently working on thesis: XPBD simulation solver, deformable bodies, rigid body dynamics
-- 🛠️ I try to build things from scratch to truly understand them
+| Project | Status | Focus |
+| --- | --- | --- |
+| [Ground Heat PINNs](https://github.com/Masood-K/Ground_heat_pinns) | Completed research | Physics-Informed Neural Networks for transient heat transfer in layered soil, validated against experimental field data. |
+| XPBD Simulation Solver | Ongoing M.Sc. thesis | Deformable and rigid-body dynamics, constraints, and contact handling. |
+| [Computer Vision Architecture Replications](https://github.com/Masood-K/computer-vision-projects) | Ongoing implementations and study | CNN architecture implementations, pretrained-model experiments and transfer learning, progressing to attention and Vision Transformers. |
 
----
+## Robotics & AI areas
 
-## Featured projects
+- **Perception:** Computer Vision, OpenCV, CNNs, attention, Vision Transformers, robotic sensors; VLM foundations.
+- **Motion & control:** Robot kinematics, robot dynamics, multibody dynamics, linear control.
+- **Modeling & simulation:** XPBD, physics-based simulation, PDE modeling, PINNs and Scientific ML.
+- **Learning & intelligence:** Machine Learning, Neural Networks, Deep Learning, PyTorch, TensorFlow/Keras; transformer, LLM and reasoning LLM foundations.
+- **Current study:** Reinforcement Learning, World Models and Diffusion Models.
 
-| Project | Description | Stack |
-|---|---|---|
-| [Ground_heat_pinns](https://github.com/Masood-K/Ground_heat_pinns) | Physics-Informed Neural Network for ground heat transfer simulation | PyTorch, PINNs |
-| [llm_from_scratch](https://github.com/Masood-K/llm_from_scratch) | LLM built from scratch — transformer architecture by hand | Python, Jupyter |
-| [computer-vision-projects](https://github.com/Masood-K/computer-vision-projects) | Alexnet, VGG, ResNET, MobileNet, SqueezeNet, UNET, OpenCV — CNN related architectures | Python, PyTorch, OpenCV |
----
+These areas reflect my research, implementations, coursework and continuing study. My LLM, reasoning LLM and VLM knowledge is foundational study.
 
-## Tech stack
+## Longer-term direction
 
-```
-Languages   Python  · C++
-Frameworks  PyTorch · TensorFlow · NumPy · Matplotlib · OpenCV
-Tools       Jupyter · Git · GitHub
-Domain      Deep Learning · Computer Vision · Scientific ML
-```
+Perception → World Representation → Dynamics / World Model → Planning / Reinforcement Learning → Action
 
----
+I am working toward understanding how these pieces connect in intelligent robotic systems.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Masood-K&show_icons=true&theme=default&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masood-K&layout=compact&hide_border=true" height="150"/>
-</p>
+## Tools
+
+Python · C++ · PyTorch · TensorFlow/Keras · NumPy · Matplotlib · OpenCV · Jupyter · Git · GitHub
