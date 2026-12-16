@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">XPBD simulation solver</title><desc id="desc">Conceptual schematic showing a rigid body, a deformable mesh, and a shared contact that sends corrections in both directions.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#122337"/><stop offset="1" stop-color="#0b1626"/></linearGradient><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#efb870"/></marker></defs>
+<rect width="1000" height="520" rx="22" fill="url(#bg)"/><rect x="28" y="28" width="944" height="464" rx="16" fill="none" stroke="#37506b"/>
+<g font-family="system-ui,Arial,sans-serif"><text x="60" y="100" fill="#a5d7e7" font-size="21" font-weight="700" letter-spacing="3">PHYSICS SIMULATION · C++</text>
+<text x="55" y="194" fill="#f3f8ff" font-size="84" font-weight="750">XPBD</text><text x="59" y="259" fill="#f3f8ff" font-size="49" font-weight="700">Simulation solver</text>
+<text x="61" y="321" fill="#afc7dc" font-size="25">Rigid and deformable bodies</text><path d="M61 362H443" stroke="#3b556d"/>
+<text x="61" y="412" fill="#a5d7e7" font-size="17" font-weight="600" letter-spacing="2">ONGOING MASTER’S THESIS</text>
+<rect x="526" y="71" width="394" height="356" rx="16" fill="#0c1828" stroke="#395775"/>
+<text x="550" y="110" fill="#bacde1" font-size="16" letter-spacing="2">RIGID–DEFORMABLE CONTACT</text>
+<path d="M562 162 L672 146 L699 189 L666 250 L567 237 Z" fill="#2c4b65" stroke="#83caff" stroke-width="3"/><path d="M562 162L599 193L699 189M599 193L567 237M599 193L666 250" fill="none" stroke="#83caff" stroke-opacity=".62" stroke-width="2"/>
+<path d="M705 213 L749 171 L876 150 L899 292 L815 331 L747 292 Z" fill="#164740" stroke="#79d9be" stroke-width="3"/><path d="M705 213L823 214L876 150M749 171L823 214L899 292M747 292L823 214L815 331M705 213L815 331" fill="none" stroke="#79d9be" stroke-width="2"/>
+<g fill="#a9ebd9"><circle cx="705" cy="213" r="4"/><circle cx="749" cy="171" r="4"/><circle cx="876" cy="150" r="4"/><circle cx="899" cy="292" r="4"/><circle cx="815" cy="331" r="4"/><circle cx="747" cy="292" r="4"/><circle cx="823" cy="214" r="4"/></g>
+<circle cx="702" cy="205" r="8" fill="#efb870"/><path d="M665 275L707 239L752 258" fill="none" stroke="#efb870" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="550" y="359" fill="#a9c7e1" font-size="17">Rigid body</text><text x="550" y="395" fill="#efb870" font-size="17">Contact affects both bodies</text><text x="779" y="359" fill="#a9ebd9" font-size="17">Deformable mesh</text>
+</g></svg>
