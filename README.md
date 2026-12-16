@@ -5,6 +5,8 @@ M.Sc. Robotic Systems Engineering · RWTH Aachen University
 
 My work spans **computer vision**, **physics-informed machine learning**, and **simulation for robotics**. Before my master's, I spent nearly eight years at Tata Consultancy Services working on SAP implementations and technical support.
 
+**Research interests:** Physical AI and robot learning, especially how world models and reinforcement learning can use physical simulation and be tested on real robots.
+
 [Portfolio](https://masood-patan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/peerulla-masood-khan-patan) · [GitHub repositories](https://github.com/Masood-K?tab=repositories)
 
 ## Featured research: Ground Heat PINNs
@@ -17,7 +19,19 @@ A PyTorch model that predicts temperature in layered soil using the heat equatio
 
 [Open the project](https://github.com/Masood-K/Ground_heat_pinns) · [Browse six thesis figures](https://github.com/Masood-K/Ground_heat_pinns/tree/main/notebooks/thesis)
 
+## Featured research: XPBD simulation solver
+
+For my ongoing master’s thesis, I’m developing a C++ physics solver based on Extended Position-Based Dynamics. I’m working on how rigid bodies and deformable objects such as cloth and rods interact, including contacts and attachments that let the two sides affect each other.
+
+[Read the project overview](https://masood-patan.vercel.app/#xpbd)
+
 ## More work
+
+### Machine Learning Projects
+
+My PyTorch generative-model notebooks cover **autoencoders, variational autoencoders (VAEs), and denoising diffusion probabilistic models (DDPMs)**. The repository also includes classification experiments and NumPy implementations of neural networks. Run notes distinguish short CPU checks from saved outputs.
+
+[Explore Machine Learning Projects](https://github.com/Masood-K/machine-learning-projects)
 
 ### Vision Transformers in PyTorch
 
@@ -29,8 +43,4 @@ Five notebooks covering image classification (ViT, DeiT, Swin), object detection
 
 I’ve worked on CNN architecture implementations, transfer-learning experiments, and attention, including a PyTorch Vision Transformer notebook on MNIST. [Browse the notebooks](https://github.com/Masood-K/computer-vision-projects).
 
-### XPBD simulation solver · Ongoing master's thesis
-
-I’m developing a physics solver for rigid and deformable bodies, with a focus on constraints and contact handling. This is a separate project from the Ground Heat PINNs research.
-
-**Tools:** Python · C++ · PyTorch · OpenCV · TensorFlow/Keras
+**Tools and methods:** Python · C++ · PyTorch · OpenCV · Physics simulation
