@@ -19,6 +19,12 @@ A PyTorch model that predicts temperature in layered soil using the heat equatio
 
 ## More work
 
+### Vision Transformers in PyTorch
+
+Five notebooks covering image classification (ViT, DeiT, Swin), object detection (DETR), and video classification (TimeSformer). Each model has its own notebook and run notes, including a pretrained DETR inference demo.
+
+[Explore the Vision Transformers project](https://github.com/Masood-K/vision-transformers)
+
 ### Computer vision and deep learning
 
 I’ve worked on CNN architecture implementations, transfer-learning experiments, and attention, including a PyTorch Vision Transformer notebook on MNIST. [Browse the notebooks](https://github.com/Masood-K/computer-vision-projects).
