@@ -1,6 +1,6 @@
 # Masood Khan Patan
 
-**Applied AI · Robotics · Physics-based simulation**  
+**Robotics AI Engineer | Simulation, Perception & Robot Learning |**  
 M.Sc. Robotic Systems Engineering · RWTH Aachen University
 
 My work spans **computer vision**, **physics-informed machine learning**, and **simulation for robotics**. Before my master's, I spent nearly eight years at Tata Consultancy Services working on SAP implementations and technical support.
